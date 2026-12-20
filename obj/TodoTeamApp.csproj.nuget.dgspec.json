@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\T14\\TodoTeamApp\\TodoTeamApp.csproj": {}
+    "C:\\Users\\iiman\\todo-team-dotnet\\TodoTeamApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\T14\\TodoTeamApp\\TodoTeamApp.csproj": {
+    "C:\\Users\\iiman\\todo-team-dotnet\\TodoTeamApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\T14\\TodoTeamApp\\TodoTeamApp.csproj",
+        "projectUniqueName": "C:\\Users\\iiman\\todo-team-dotnet\\TodoTeamApp.csproj",
         "projectName": "TodoTeamApp",
-        "projectPath": "C:\\Users\\T14\\TodoTeamApp\\TodoTeamApp.csproj",
-        "packagesPath": "C:\\Users\\T14\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\T14\\TodoTeamApp\\obj\\",
+        "projectPath": "C:\\Users\\iiman\\todo-team-dotnet\\TodoTeamApp.csproj",
+        "packagesPath": "C:\\Users\\iiman\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\iiman\\todo-team-dotnet\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\T14\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\iiman\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
